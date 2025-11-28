@@ -8,8 +8,8 @@ import {
 } from "@mui/material";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
-import { BACKEND_URL, showNotification } from "../App.tsx";
-import { usePreferences } from "./PreferencesContext.tsx";
+import { BACKEND_URL, showNotification } from "../App";
+import { usePreferences } from "./PreferencesContext";
 
 const Register = () => {
   const [username, setUsername] = useState("");

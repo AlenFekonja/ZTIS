@@ -8,8 +8,8 @@ import {
   Typography,
 } from "@mui/material";
 import { Link, useNavigate } from "react-router-dom";
-import { BACKEND_URL, IS_PRODUCTION, showNotification } from "../App.tsx";
-import { usePreferences } from "./PreferencesContext.tsx";
+import { BACKEND_URL, IS_PRODUCTION, showNotification } from "../App";
+import { usePreferences } from "./PreferencesContext";
 
 const AuthComponent = () => {
   const [email, setEmail] = useState("");
@@ -48,6 +48,7 @@ const AuthComponent = () => {
           </Typography>
           <TextField
             label="Email"
+            name="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             fullWidth
@@ -65,6 +66,7 @@ const AuthComponent = () => {
           <TextField
             label="Password"
             type="password"
+            name="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             fullWidth

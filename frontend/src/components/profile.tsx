@@ -14,8 +14,8 @@ import {
 } from "@mui/material";
 import axios from "axios";
 import { Trophy } from "lucide-react";
-import { getAndParseJWT } from "./jwt.tsx";
-import { BACKEND_URL } from "../App.tsx";
+import { getAndParseJWT } from "./jwt";
+import { BACKEND_URL } from "../App";
 
 interface UserProfile {
   _id: string;

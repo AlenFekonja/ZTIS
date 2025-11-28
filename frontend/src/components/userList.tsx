@@ -8,8 +8,8 @@ import {
   Box,
   useMediaQuery,
 } from "@mui/material";
-import { BACKEND_URL, showNotification } from "../App.tsx";
-import { getAndParseJWT } from "./jwt.tsx";
+import { BACKEND_URL, showNotification } from "../App";
+import { getAndParseJWT } from "./jwt";
 import { useNavigate } from "react-router-dom";
 
 export interface User {

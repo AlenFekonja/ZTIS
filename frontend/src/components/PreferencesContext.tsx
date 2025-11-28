@@ -6,10 +6,10 @@ import React, {
   useContext,
 } from "react";
 import axios from "axios";
-import { getAndParseJWT } from "./jwt.tsx";
+import { getAndParseJWT } from "./jwt";
 
 import { ThemeProvider, createTheme, CssBaseline } from "@mui/material";
-import { BACKEND_URL } from "../App.tsx";
+import { BACKEND_URL } from "../App";
 
 export const THEME_OPTIONS = ["light", "dark"] as const;
 export const FONT_OPTIONS = ["sans-serif", "serif", "monospace"] as const;

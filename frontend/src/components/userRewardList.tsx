@@ -6,8 +6,8 @@ import {
   Typography,
   Box,
 } from "@mui/material";
-import { getAndParseJWT } from "./jwt.tsx";
-import { BACKEND_URL, showNotification } from "../App.tsx";
+import { getAndParseJWT } from "./jwt";
+import { BACKEND_URL, showNotification } from "../App";
 
 interface Reward {
   _id: string;

@@ -13,8 +13,8 @@ import {
   MenuItem,
 } from "@mui/material";
 import { useNavigate, useParams } from "react-router-dom";
-import { BACKEND_URL, showNotification } from "../App.tsx";
-import { getAndParseJWT } from "./jwt.tsx";
+import { BACKEND_URL, showNotification } from "../App";
+import { getAndParseJWT } from "./jwt";
 import { useLocation } from "react-router-dom";
 
 export interface Task {
@@ -192,6 +192,7 @@ const TaskForm = () => {
               <Box mb={2}>
                 <TextField
                   label="Title"
+                  name="title"
                   value={newTask.title}
                   onChange={(e) =>
                     setNewTask({ ...newTask, title: e.target.value })
@@ -205,6 +206,7 @@ const TaskForm = () => {
                 <TextField
                   label="Event Date"
                   type="date"
+                  name="date"
                   value={newTask.event_date}
                   onChange={(e) =>
                     setNewTask({ ...newTask, event_date: e.target.value })
@@ -219,6 +221,7 @@ const TaskForm = () => {
                 <TextField
                   label="Start Time"
                   type="time"
+                  name="start_time"
                   value={newTask.start_time}
                   onChange={(e) =>
                     setNewTask({ ...newTask, start_time: e.target.value })
@@ -233,6 +236,7 @@ const TaskForm = () => {
                 <TextField
                   label="End Time"
                   type="time"
+                  name="end_time"
                   value={newTask.end_time}
                   onChange={(e) =>
                     setNewTask({ ...newTask, end_time: e.target.value })
@@ -246,6 +250,7 @@ const TaskForm = () => {
               <Box mb={2}>
                 <TextField
                   label="Description"
+                  name="description"
                   value={newTask.description}
                   onChange={(e) =>
                     setNewTask({ ...newTask, description: e.target.value })
@@ -263,6 +268,7 @@ const TaskForm = () => {
                       setNewTask({ ...newTask, category: e.target.value })
                     }
                     label="Category"
+                    name="category"
                   >
                     {["work", "school", "sport", "hobby", "personal"].map(
                       (option) => (
@@ -284,6 +290,7 @@ const TaskForm = () => {
                       setNewTask({ ...newTask, status: e.target.value })
                     }
                     label="Status"
+                    name="status"
                   >
                     <MenuItem value="started">Started</MenuItem>
                     <MenuItem value="completed">Completed</MenuItem>
@@ -294,6 +301,7 @@ const TaskForm = () => {
               <Box mb={2}>
                 <TextField
                   label="Reminder"
+                  name="reminder"
                   type="datetime-local"
                   value={newTask.reminder}
                   onChange={(e) =>
@@ -307,6 +315,7 @@ const TaskForm = () => {
               <Box mb={2}>
                 <TextField
                   label="Notes"
+                  name="notes"
                   value={newTask.notes}
                   onChange={(e) =>
                     setNewTask({ ...newTask, notes: e.target.value })
@@ -316,7 +325,7 @@ const TaskForm = () => {
               </Box>
 
               <Box display="flex" justifyContent="flex-end">
-                <Button type="submit" variant="contained">
+                <Button type="submit" name="submit" variant="contained">
                   {editingTask ? "Update Task" : "Create Task"}
                 </Button>
               </Box>

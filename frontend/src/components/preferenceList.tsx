@@ -18,9 +18,9 @@ import CancelIcon from "@mui/icons-material/Cancel";
 import EditIcon from "@mui/icons-material/Edit";
 import DeleteIcon from "@mui/icons-material/Delete";
 
-import { getAndParseJWT } from "./jwt.tsx";
-import { BACKEND_URL, showNotification } from "../App.tsx";
-import { usePreferences } from "./PreferencesContext.tsx"; // Pomembno za layout
+import { getAndParseJWT } from "./jwt";
+import { BACKEND_URL, showNotification } from "../App";
+import { usePreferences } from "./PreferencesContext"; // Pomembno za layout
 
 export interface Preference {
   _id?: string;
@@ -73,6 +73,7 @@ const PreferencesList = () => {
   const renderCards = () =>
     preferences.map((preference) => (
       <Card
+        data-layout={layout}
         key={preference._id}
         className="preference"
         sx={{

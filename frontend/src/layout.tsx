@@ -1,9 +1,9 @@
 import React, { useEffect } from "react";
 import { Outlet, useNavigate } from "react-router-dom";
-import Navbar from "./components/navbar.tsx";
+import Navbar from "./components/navbar";
 import { Box, Typography, Stack } from "@mui/material";
-import { getAndParseJWT } from "./components/jwt.tsx";
-import { usePreferences } from "./components/PreferencesContext.tsx";
+import { getAndParseJWT } from "./components/jwt";
+import { usePreferences } from "./components/PreferencesContext";
 
 const Footer = () => {
   const { preference } = usePreferences();

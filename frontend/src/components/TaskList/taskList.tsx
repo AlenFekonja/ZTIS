@@ -16,10 +16,10 @@ import {
   Edit as EditIcon,
   Delete as DeleteIcon,
 } from "@mui/icons-material";
-import { BACKEND_URL, showNotification } from "../../App.tsx";
-import { usePreferences } from "../PreferencesContext.tsx";
+import { BACKEND_URL, showNotification } from "../../App";
+import { usePreferences } from "../PreferencesContext";
 import "./taskList.css";
-import { getAndParseJWT } from "../jwt.tsx";
+import { getAndParseJWT } from "../jwt";
 
 export interface Task {
   _id: string;

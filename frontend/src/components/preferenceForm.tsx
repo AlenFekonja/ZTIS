@@ -12,8 +12,8 @@ import {
   MenuItem,
 } from "@mui/material";
 import { useNavigate, useParams } from "react-router-dom";
-import { getAndParseJWT } from "./jwt.tsx";
-import { BACKEND_URL, showNotification } from "../App.tsx";
+import { getAndParseJWT } from "./jwt";
+import { BACKEND_URL, showNotification } from "../App";
 import {
   THEME_OPTIONS,
   FONT_OPTIONS,
@@ -22,7 +22,7 @@ import {
   FontOption,
   LayoutOption,
   usePreferences,
-} from "./PreferencesContext.tsx";
+} from "./PreferencesContext";
 
 export interface Preference {
   _id?: string;
@@ -179,6 +179,7 @@ const PreferenceForm = () => {
                   value={preference.theme}
                   sx={{ fontFamily: "inherit", mb: 3 }}
                   label="Theme"
+                  name="theme"
                   onChange={(e) =>
                     setPreference({
                       ...preference,
@@ -203,6 +204,7 @@ const PreferenceForm = () => {
                 <Select
                   value={preference.font}
                   label="Font"
+                  name="font"
                   sx={{ fontFamily: "inherit", mb: 3 }}
                   onChange={(e) =>
                     setPreference({
@@ -228,6 +230,7 @@ const PreferenceForm = () => {
                 <Select
                   value={preference.layout}
                   label="Layout"
+                  name="layout"
                   sx={{ fontFamily: "inherit", mb: 3 }}
                   onChange={(e) =>
                     setPreference({
@@ -253,6 +256,7 @@ const PreferenceForm = () => {
                 <Select
                   value={preference.active ? "true" : "false"}
                   label="Active"
+                  name="active"
                   sx={{ fontFamily: "inherit", mb: 3 }}
                   onChange={(e) =>
                     setPreference({
@@ -270,7 +274,7 @@ const PreferenceForm = () => {
                 </Select>
               </FormControl>
 
-              <Button variant="contained" type="submit">
+              <Button variant="contained" name="submit" type="submit">
                 {editing ? "Update Preference" : "Create Preference"}
               </Button>
             </form>

@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { getAndParseJWT } from '../components/jwt.tsx';
+import { getAndParseJWT } from '../components/jwt';
 import annyang from 'annyang';
 import { Button } from '@mui/material';
 

@@ -19,8 +19,8 @@ import {
   MenuItem,
 } from "@mui/material";
 import { Trophy, Edit2, Trash2 } from "lucide-react";
-import { BACKEND_URL, showNotification } from "../App.tsx";
-import { usePreferences } from "./PreferencesContext.tsx";
+import { BACKEND_URL, showNotification } from "../App";
+import { usePreferences } from "./PreferencesContext";
 
 export interface Reward {
   _id: string;

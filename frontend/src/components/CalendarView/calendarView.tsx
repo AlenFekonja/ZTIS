@@ -8,8 +8,8 @@ import { Task } from "../TaskList/taskList";
 import { Typography, Box, Dialog, Button } from "@mui/material";
 import "./calendarView.css";
 import { useNavigate } from "react-router-dom";
-import {getAndParseJWT} from "../jwt.tsx";
-import { BACKEND_URL } from "../../App.tsx";
+import {getAndParseJWT} from "../jwt";
+import { BACKEND_URL } from "../../App";
 
 const locales = {
   "en-US": enUS,
@@ -167,13 +167,13 @@ const CalendarView = () => {
             startAccessor="start"
             endAccessor="end"
             date={currentDate}
-            onNavigate={(date) => setCurrentDate(date)}
+            onNavigate={(date: any) => setCurrentDate(date)}
             view={currentView}
-            onView={(view) => setCurrentView(view)}
+            onView={(view: any) => setCurrentView(view)}
             defaultView="month"
             views={["month", "week", "day", "agenda"]}
             popup
-            eventPropGetter={eventStyleGetter}
+            eventPropGetter={eventStyleGetter as any}
             onSelectEvent={(event: CalendarEvent) => {
               setSelectedEvent(event);
               setIsModalOpen(true);

@@ -19,9 +19,9 @@ import {
   Divider,
 } from "@mui/material";
 import { MoreVertical, User, Menu as MenuIcon } from "lucide-react";
-import VoiceCommand from "./voiceCommand.tsx";
+import VoiceCommand from "./voiceCommand";
 import { useNavigate } from "react-router-dom";
-import { getAndParseJWT } from "./jwt.tsx";
+import { getAndParseJWT } from "./jwt";
 
 const Navbar = () => {
   const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);

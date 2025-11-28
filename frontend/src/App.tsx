@@ -1,19 +1,19 @@
 import React from "react";
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-import UserList from "./components/userList.tsx";
-import RewardList from "./components/rewardList.tsx";
-import PreferenceList from "./components/preferenceList.tsx";
-import UserRewardList from "./components/userRewardList.tsx";
-import AuthPage from "./components/auth.tsx";
-import Layout from "./layout.tsx";
-import { ServiceWorker } from "./serviceWorker.tsx";
-import Shortcuts from "./components/shortcuts.tsx";
-import Register from "./components/register.tsx";
-import TaskForm from "./components/taskForm.tsx";
-import PreferenceForm from "./components/preferenceForm.tsx";
-import Profile from "./components/profile.tsx";
-import TaskManager from "./components/taskManager.tsx";
-import { PreferencesProvider } from "./components/PreferencesContext.tsx";
+import UserList from "./components/userList";
+import RewardList from "./components/rewardList";
+import PreferenceList from "./components/preferenceList";
+import UserRewardList from "./components/userRewardList";
+import AuthPage from "./components/auth";
+import Layout from "./layout";
+import { ServiceWorker } from "./serviceWorker";
+import Shortcuts from "./components/shortcuts";
+import Register from "./components/register";
+import TaskForm from "./components/taskForm";
+import PreferenceForm from "./components/preferenceForm";
+import Profile from "./components/profile";
+import TaskManager from "./components/taskManager";
+import { PreferencesProvider } from "./components/PreferencesContext";
 export function showNotification(title: string, body: string) {
   if (Notification.permission === "granted") {
     new Notification(title, { body });
